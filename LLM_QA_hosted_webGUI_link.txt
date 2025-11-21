@@ -1,0 +1,4 @@
+Name: Igwe Franklin
+Matric number: 21CG029861
+Live URL of hosted application: https://llm-project-chi.vercel.app/
+GitHub repository link: https://github.com/zion7-tech/LLM_PROJECT
